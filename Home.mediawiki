@@ -5,3 +5,6 @@ Some examplanation:
 In a git repository, you add files to the "staging area", letting git know that these are the files and versions of those files you would like it to remember, and then you actually commit those files in the staging area. Thats how you keep track of versions. 
 
 With this, the bundler could use filters to grab different groups of files, check if theyve changed (perhaps checking if modified is different than a last_modfified field which could be set by the revision saving mechanism) and then save them. In the analogy the bundler's filter acts as the staging area, only grabbing the tiddlers you care about, and the revision saving mechansism acts as the git commit.
+
+=== "good practice" hints ===
+* https://github.com/nodejs/node/blob/master/CONTRIBUTING.md
