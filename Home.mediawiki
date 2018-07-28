@@ -17,4 +17,4 @@ With this, the bundler could use filters to grab different groups of files, chec
 * add a ToC to this page.
 ** check wikiPediaH as needed
 * seems wikis can be cloned locally
-* ...
+* https://github.com/haltu/muuri/issues/196#issuecomment-408331189
