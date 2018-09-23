@@ -1,1 +1,1 @@
-Considering the use of a Footer.
+Considering the use of a Footer within these Wiki pages.
