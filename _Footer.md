@@ -1,0 +1,1 @@
+Considering the use of a Footer.
