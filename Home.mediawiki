@@ -20,3 +20,6 @@ With this, the bundler could use filters to grab different groups of files, chec
 ** check wikiPediaH as needed
 * seems wikis can be cloned locally
 * https://github.com/haltu/muuri/issues/196#issuecomment-408331189
+
+==== ... ====
+https://singularityhub.com/2019/08/23/the-promise-of-direct-air-capture-making-stuff-out-of-thin-air/?utm_medium=email&utm_content=the-promise-of-direct-air-capture-making-stuff-out-of-thin-air
