@@ -1,6 +1,15 @@
 * https://www.bloomberg.com/graphics/2019-yield-curve-inversions/
 ** relocate this.
 
+* test the use of extended CharH values such as 🐟
+** test the Chinese telegraphy range
+* This should become meaningful text, since Edits are possible.
+- toolbar commands seem to be at least educational
+* "-" and "*" seem to be interchangable ...
+* ... but the vertical spacing is altered (which can be used as a Feature)
+
+1. ...
+
 === Welcome to the WipHww wiki! ===
 
 Some explanation: 
