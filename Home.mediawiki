@@ -1,5 +1,7 @@
 * start to expand the structure of these Wiki environments
 ** try using these pages to host CurbSide training Notes
+*** link directly here from Tasks
+
 * (c/sh)ould I try to create a CamelCase environment?
 * https://www.bloomberg.com/graphics/2019-yield-curve-inversions/
 ** relocate this.
