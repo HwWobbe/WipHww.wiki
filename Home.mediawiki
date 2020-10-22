@@ -1,7 +1,7 @@
 * It may be practical to share Tiddler Exports with Lz using GitGub.
 ** Start by testing shared access to this GitHub wiki.
-*** Link out to this Wiki's repository.
-*** ...
+*** Link out to this Wiki's repository. ( worked )
+** upload a file. *.JSON
 
 ----
 
