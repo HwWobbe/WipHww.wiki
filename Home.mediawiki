@@ -1,3 +1,8 @@
+* Is it practical to share Tiddler Exports with Lz?
+** Start by testing shared access to this GitHub wiki
+
+----
+
 * start to expand the structure of these Wiki environments
 ** try using these pages to host CurbSide training Notes
 *** link directly here from Tasks
