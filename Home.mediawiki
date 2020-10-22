@@ -1,5 +1,7 @@
-* Is it practical to share Tiddler Exports with Lz?
-** Start by testing shared access to this GitHub wiki
+* It may be practical to share Tiddler Exports with Lz using GitGub.
+** Start by testing shared access to this GitHub wiki.
+*** Link out to this Wiki's repository.
+*** ...
 
 ----
 
