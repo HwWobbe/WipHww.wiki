@@ -45,7 +45,7 @@ With this, the bundler could use filters to grab different groups of files, chec
 
 ----
 
-=== ... ===
+=== enhance: ===
 * add a ToC to this page.
 ** check wikiPediaH as needed
 * seems wikis can be cloned locally
