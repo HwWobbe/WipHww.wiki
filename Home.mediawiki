@@ -1,5 +1,5 @@
 * Ideally, I will finally get a GitHub TwFile implemented properly.
-
+** Paused: due to a shift in focus to TiddlyHost
 * It may be practical to share Tiddler Exports with Lz using GitGub.
 ** Start by testing shared access to this GitHub wiki.
 *** Link out to this Wiki's repository. ( worked )
