@@ -1,5 +1,13 @@
+Thu, Mar 10, 10:44 AM (1 day ago)
+to me from rst:
+
+[Note: This is obviously not a secure way to trade info. For now, it's fine by me, because none of what I am talking about here is much of a secret.]
+
+----
+
 * Ideally, I will finally get a GitHub TwFile implemented properly.
 ** Paused: due to a shift in focus to TiddlyHost
+*** which is diminishing the original need, a trend that is likely to continue
 *** 2021-06-26: assessing residual needs
 * It may be practical to share Tiddler Exports with Lz using GitGub.
 ** Start by testing shared access to this GitHub wiki.
