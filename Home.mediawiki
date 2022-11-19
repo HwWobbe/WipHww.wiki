@@ -1,3 +1,7 @@
+* https://github.com/simonbaird/tiddlyhost/wiki/About-the-two-different-save-methods
+** review
+----
+
 Thu, Mar 10, 10:44 AM (1 day ago)
 to me from rst:
 
