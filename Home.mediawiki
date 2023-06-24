@@ -1,5 +1,8 @@
 * https://github.com/simonbaird/tiddlyhost/wiki/About-the-two-different-save-methods
 ** review
+* https://github.com/HwWobbe/WipHww/blob/main/README.md#2022-12
+* https://github.com/HwWobbe/WipHww/blob/main/README.md#202112
+
 ----
 
 Thu, Mar 10, 10:44 AM (1 day ago)
