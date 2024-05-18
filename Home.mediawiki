@@ -1,5 +1,6 @@
 * https://github.com/simonbaird/tiddlyhost/wiki/About-the-two-different-save-methods
 ** ReView the dialects
+** restucture these Pages.
 * https://github.com/HwWobbe/WipHww/blob/main/README.md#2022-12
 * https://github.com/HwWobbe/WipHww/blob/main/README.md#202112
 
